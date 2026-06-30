@@ -1,0 +1,30 @@
+{
+  "name": "noname-room-server",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Noname 三国杀 WebSocket 房间服务器（最小化版本）",
+  "scripts": {
+    "start": "tsx src/index.ts",
+    "dev": "tsx watch src/index.ts",
+    "build": "tsup",
+    "build:win": "tsx build.ts win32",
+    "build:mac": "tsx build.ts macos",
+    "build:linux": "tsx build.ts linux",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "test:coverage": "vitest run --coverage"
+  },
+  "dependencies": {
+    "ws": "^8.19.0"
+  },
+  "devDependencies": {
+    "@types/node": "^25.2.3",
+    "@types/ws": "^8.18.1",
+    "@vitest/coverage-v8": "^4.1.9",
+    "minimist": "^1.2.8",
+    "tsup": "^8.5.1",
+    "tsx": "^4.21.0",
+    "typescript": "^5.9.3"
+  }
+}

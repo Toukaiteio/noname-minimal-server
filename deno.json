@@ -1,0 +1,9 @@
+{
+  "tasks": {
+    "start": "deno run --allow-net --allow-env --allow-read src/index.ts",
+    "watch": "deno run --allow-net --allow-env --allow-read --watch src/index.ts"
+  },
+  "imports": {
+    "ws": "npm:ws@^8.19.0"
+  }
+}
